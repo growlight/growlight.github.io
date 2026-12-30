@@ -23,7 +23,7 @@
 <main class="wrap">
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: October 28, 2026</p>
+<p class="updated">Last updated: December 30, 2026</p>
 
 <div class="callout">
   <p><strong>The short version.</strong> CouplesBudget stores the budget information you type in
@@ -190,10 +190,10 @@ serves the purpose it was collected for. In practice:</p>
   <thead><tr><th>Data</th><th>Retained</th></tr></thead>
   <tbody>
     <tr><td>Your account and household data</td><td>For as long as your account exists. There is no automatic expiry while you are an active user — the app’s purpose is to keep a running budget history.</td></tr>
-    <tr><td>Deleted transactions and other records</td><td>Removed outright when you delete them, after a brief in-app undo window. We do not keep hidden copies of deleted rows.</td></tr>
+    <tr><td>Deleted transactions and other records</td><td>Removed from our database when the deletion completes, after a brief in-app undo window.</td></tr>
     <tr><td>Your account after a deletion request</td><td>Erased from live systems as described below.</td></tr>
     <tr><td>Purchase records</td><td>Kept while your account exists, and after a refund, as the record that the purchase and the refund happened. We may keep it longer where tax or accounting rules require.</td></tr>
-    <tr><td>Encrypted database backups</td><td>Up to 7 days, after which they are overwritten on a rolling basis. Deleted data may persist in a backup for that window and is not restored or used for any other purpose.</td></tr>
+    <tr><td>Server database backups</td><td>Our Supabase plan does not include automatic database backups, and we do not keep our own server backups. If the database is permanently lost, we cannot restore your shared budget from a backup.</td></tr>
     <tr><td>The copy on your device</td><td>Removed when you delete the app. If your iPhone backs up to iCloud or a computer, that backup may contain a copy under your control and Apple’s terms, not ours.</td></tr>
   </tbody>
 </table>
@@ -243,9 +243,8 @@ too, where we are not required to keep it.</p>
 <p>Your spending history is genuinely removed rather than anonymised, which means your household’s
 historical totals drop by whatever you had recorded. That is a deliberate choice: “deleted” should
 mean deleted.</p>
-<p>Two honest caveats. Your partner’s phone keeps its own offline copy of the household, and
-transactions you deleted may linger there until their app next reconciles. And residual copies sit
-in our encrypted backups until they age out within the 7-day window described above.</p>
+<p>Your partner’s phone keeps its own offline copy of the household. Transactions you deleted
+may linger there until their app next reconciles.</p>
 
 <h2>For California residents</h2>
 <p>From users who create an account, the categories of personal information we have collected in
