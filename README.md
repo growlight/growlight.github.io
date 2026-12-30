@@ -80,7 +80,9 @@ when the code moves:
   we protect your information" and lists "diagnosing and fixing problems" as a legitimate-interests
   purpose. Only add claims about how that access is limited (MFA, no copies outside the database)
   once they are actually practised.
-- Database backups are retained 7 days on the Supabase free tier.
+- Production uses Supabase Free, which has no automatic database backups. CouplesBudget keeps
+  no operator-run server backups. Recheck the backup and deletion disclosures before changing
+  the Supabase plan or enabling backups (app repo issue #261).
 - Transaction deletion is a hard delete, with no tombstone rows.
 - Account deletion removes the user's transactions, incomes, profile and unreferenced per-person
   budgets, and reassigns per-person budgets that still hold others' spending. It also removes
