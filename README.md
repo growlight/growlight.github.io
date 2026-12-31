@@ -83,7 +83,11 @@ when the code moves:
 - Production uses Supabase Free, which has no automatic database backups. CouplesBudget keeps
   no operator-run server backups. Recheck the backup and deletion disclosures before changing
   the Supabase plan or enabling backups (app repo issue #261).
-- Transaction deletion is a hard delete, with no tombstone rows.
+- Transaction deletion is a hard delete, with no tombstone rows, and removes its payment method selection.
+- Payment method options are household-managed labels and are visible to both members in a
+  synced household. A retired option stays on transactions that used it. A saved method is
+  optional and appears in the transactions CSV. Clearing the method removes the saved choice
+  from the transaction. These are manually entered labels such as Cash or Visa.
 - Account deletion removes the user's transactions, incomes, profile and unreferenced per-person
   budgets, and reassigns per-person budgets that still hold others' spending. It also removes
   their personal budget display order.

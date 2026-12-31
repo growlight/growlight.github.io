@@ -82,15 +82,18 @@ partner, and the display names and roles (owner or partner) of its members.</p>
 <table>
   <thead><tr><th>Record</th><th>What it contains</th></tr></thead>
   <tbody>
-    <tr><td>Transactions</td><td>Amount, date, merchant name, a free-text note, the budget category, any tags, and which household member spent it</td></tr>
+    <tr><td>Transactions</td><td>Amount, date, merchant name, a free-text note, the budget category, any tags, an optional payment method label, and which household member spent it</td></tr>
     <tr><td>Income</td><td>Amount, date, source, a free-text note, and which household member earned it</td></tr>
     <tr><td>Budget categories</td><td>Category name, budget amount, monthly or annual period, whether it is shared or per-person. When you change an amount &ldquo;starting this month&rdquo; (or year), we also keep the amount earlier months had, so their totals and anything they carried over stay as they were</td></tr>
     <tr><td>Tags</td><td>Tag names you create and apply to transactions</td></tr>
+    <tr><td>Payment method options</td><td>Labels your household enters, such as Cash or Visa, and whether each option is retired. A retired option stays visible on transactions that used it</td></tr>
     <tr><td>Budget display order</td><td>The order you have arranged your budget cards in. Each household member has their own, so rearranging yours never moves your partner&rsquo;s</td></tr>
   </tbody>
 </table>
 <p>The merchant, note and source fields are free text. Whatever you type into them is stored as
 written, so please don’t put anything in there you wouldn’t want your household partner to read.</p>
+<p>In a synced household, both partners can see payment method options and saved choices.
+Use short labels such as Cash or Visa. Leave out card numbers and other payment credentials.</p>
 
 <h3>Purchases</h3>
 <p>If you buy the paid version, we store a record that the purchase happened: the identifier Apple
@@ -204,7 +207,7 @@ serves the purpose it was collected for. In practice:</p>
   <li><strong>Access</strong> the personal information we hold about you, and know how it is used and who it has been disclosed to.</li>
   <li><strong>Correct</strong> anything inaccurate — most of it you can edit directly in the app.</li>
   <li><strong>Delete</strong> your account and the personal information associated with it. You can do this yourself in the app — Settings → Delete Account — without asking us. If you never created an account, there is nothing on our side to delete; removing the app removes the data.</li>
-  <li><strong>Export</strong> a copy of the data you provided, in a structured, commonly used, machine-readable format. You can do this yourself at any time, without asking us — Settings → Export Data produces your household's transactions and income as CSV files.</li>
+  <li><strong>Export</strong> a copy of the data you provided, in a structured, commonly used, machine-readable format. You can do this yourself at any time, without asking us — Settings → Export Data produces your household's transactions and income as CSV files. The transaction file includes payment method labels when recorded.</li>
   <li><strong>Withdraw consent</strong> or object to processing, understanding that the app cannot function without storing the data it is built to store.</li>
   <li><strong>Complain</strong> to a regulator — the Office of the Privacy Commissioner of Canada, your EU or UK supervisory authority, or your state Attorney General, as applicable. We would appreciate the chance to address it first.</li>
 </ul>
@@ -226,13 +229,13 @@ telling you why. There is no charge for a reasonable request.</p>
 <ul>
   <li>Your sign-in record, so the account no longer exists.</li>
   <li>Your profile, including your display name.</li>
-  <li>Every transaction you recorded, and the tags attached to them.</li>
+  <li>Every transaction you recorded, including its tags and payment method selection.</li>
   <li>Every income record you recorded.</li>
   <li>Any per-person budgets belonging to you. Where one still has other members’ spending in it,
   it passes to the remaining member rather than being destroyed with their data inside it.</li>
   <li>The order you had arranged your budget cards in.</li>
 </ul>
-<p>What stays is your household’s shared material: shared budgets, tags, and the transactions and
+<p>What stays is your household’s shared material: shared budgets, tags, payment method options, and the transactions and
 income recorded by the other member — that is their data, not yours. If you were the last member,
 the household goes too.</p>
 <p>One other record stays: if you bought the paid version, the purchase record described above
