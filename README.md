@@ -107,6 +107,9 @@ when the code moves:
   "All months" rewrites those rows to the new amount rather than keeping the old one anywhere.
   The "Budget categories" row of the stored-records table says so; a change to what is kept, or
   any per-member visibility, changes that row.
+- Monthly and annual carryover settings are stored with the budget category (`carryover_enabled`
+  and `annual_carryover_enabled`, app repo issues #126 and #308). They sync with the category for
+  signed-in households. The app calculates balances from budget and transaction history.
 - Purchase records store an Apple transaction identifier, the product, the purchase time and a
   revocation time. No card number or payment credential is stored, and Apple — not us — processes
   the payment. Adding a payment processor of our own, or storing anything Apple sends beyond the
